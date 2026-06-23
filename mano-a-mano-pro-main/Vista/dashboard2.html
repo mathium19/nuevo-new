@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mano a mano - Panel de Control</title>
+    <link rel="stylesheet" href="css/dashboard2.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="contenedor-dashboard">
+        <aside class="barra-lateral">
+            <div style="padding: 10px 25px; font-size: 11px; text-transform: uppercase; color: #64748b; font-weight: 700; margin-top: 10px;">
+                Navegación Prototipo
+            </div>
+            <nav class="menu-navegacion" style="flex-grow: 0; margin-bottom: 20px;">
+                <ul>
+                    <li><a href="dashboard.html" style="font-size: 13px; padding: 8px 25px;"><i class="fa-solid fa-user-shield"></i> Panel Admin</a></li>
+                    <li><a href="dashboar2.html" class="activo" style="font-size: 13px; padding: 8px 25px;"><i class="fa-solid fa-helmet-safety"></i> Panel Técnico</a></li>
+                    <li><a href="dashboard-cliente.html" style="font-size: 13px; padding: 8px 25px;"><i class="fa-solid fa-user"></i> Panel Cliente</a></li>
+                </ul>
+            </nav>
+            <hr style="border: 0; border-top: 1px solid #334155; margin: 0 20px 20px 20px;">
+            <div class="marca-plataforma" style="font-size: 24px; font-weight: 700; color: var(--verde-tecnico); padding: 0 25px; margin-bottom: 35px; display: flex; align-items: center; gap: 10px;">
+                <i class="fa-solid fa-handshake-angle"></i> Confiapp
+            </div>
+            <nav class="menu-navegacion">
+                <ul>
+                    <li><a href="#" class="activo"><i class="fa-solid fa-briefcase"></i> Mis Servicios</a></li>
+                    <li><a href="#"><i class="fa-solid fa-wallet"></i> Billetera</a></li>
+                    <li><a href="#"><i class="fa-solid fa-star"></i> Calificaciones</a></li>
+                </ul>
+            </nav>
+            <div class="zona-salir">
+                <a href="index.html" class="boton-salir">
+                    <i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión
+                </a>
+            </div>
+        </aside>
+            
+            <nav class="menu-navegacion">
+                <ul>
+                    <li><a href="#" class="activo"><i class="fa-solid fa-briefcase"></i> Mis Servicios</a></li>
+                    <li><a href="#"><i class="fa-solid fa-wallet"></i> Billetera</a></li>
+                    <li><a href="#"><i class="fa-solid fa-star"></i> Calificaciones</a></li>
+                </ul>
+            </nav>
+
+            <div class="zona-salir">
+                <a href="index.html" class="boton-salir">
+                    <i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión
+                </a>
+            </div>
+        </aside>
+
+        <!-- ÁREA CENTRAL DE TRABAJO -->
+        <main class="contenido-principal">
+            
+            <!-- Barra Superior con estado de disponibilidad -->
+            <header class="barra-superior">
+                <div class="bienvenida">
+                    <h2>Panel del Técnico</h2>
+                    <p>Gestiona tus trabajos asignados, cotizaciones y ganancias del día.</p>
+                </div>
+                
+                <div class="perfil-tecnico">
+                    <!-- Control de estado requerido para el rol Técnico -->
+                    <div class="estado-disponible">
+                        <span class="punto-verde"></span> Disponible
+                    </div>
+                    <div class="avatar-tecnico">
+                        <i class="fa-solid fa-user-gear"></i>
+                    </div>
+                    <span>Andrés López</span>
+                </div>
+            </header>
+
+            <!-- TARJETAS DE INDICADORES FINANCIEROS Y OPERATIVOS -->
+            <section class="bloque-metricas">
+                
+                <div class="tarjeta-metrica">
+                    <div class="metrica-info">
+                        <h3>Mis Ganancias</h3>
+                        <p class="valor">$480,000</p>
+                        <span class="subtexto">Saldo disponible</span>
+                    </div>
+                    <div class="metrica-icono bg-verde">
+                        <i class="fa-solid fa-hand-holding-dollar"></i>
+                    </div>
+                </div>
+
+                <div class="tarjeta-metrica">
+                    <div class="metrica-info">
+                        <h3>Trabajos Hoy</h3>
+                        <p class="valor">2</p>
+                        <span class="subtexto" style="color: #2563eb;">1 pendiente por confirmar</span>
+                    </div>
+                    <div class="metrica-icono bg-azul">
+                        <i class="fa-solid fa-calendar-day"></i>
+                    </div>
+                </div>
+
+                <div class="tarjeta-metrica">
+                    <div class="metrica-info">
+                        <h3>Reputación</h3>
+                        <p class="valor">4.8 / 5</p>
+                        <span class="subtexto" style="color: #f59e0b;"><i class="fa-solid fa-star"></i> Excelente perfil</span>
+                    </div>
+                    <div class="metrica-icono bg-amarillo">
+                        <i class="fa-solid fa-award"></i>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- TABLA DE ORDENES DE TRABAJO ASIGNADAS -->
+            <section class="bloque-servicios">
+                <h3 class="titulo-seccion">Agenda y Solicitudes Recientes</h3>
+                
+                <div class="tabla-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Código</th>
+                                <th>Cliente / Teléfono</th>
+                                <th>Dirección del Servicio</th>
+                                <th>Fecha y Hora</th>
+                                <th>Estado</th>
+                                <th>Acciones</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>#SRV-302</strong></td>
+                                <td>Carlos Mendoza (312 456 7890)</td>
+                                <td>Calle 45 #12-34, Barrio Cedritos</td>
+                                <td>Hoy - 02:00 PM</td>
+                                <td><span class="etiqueta-estado en-progreso">En Progreso</span></td>
+                                <td>
+                                    <div class="botones-accion">
+                                        <button class="btn-detalles">Ver Mapa</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>#SRV-305</strong></td>
+                                <td>María Fernanda (315 987 6543)</td>
+                                <td>Carrera 7 #116-50, Apto 402</td>
+                                <td>Mañana - 09:00 AM</td>
+                                <td><span class="etiqueta-estado pendiente">Por Confirmar</span></td>
+                                <td>
+                                    <div class="botones-accion">
+                                        <button class="btn-aceptar">Aceptar</button>
+                                        <button class="btn-detalles">Detalles</button>
+                                    </div>
+                                </td>
+                            </tr>
+                            <tr>
+                                <td><strong>#SRV-298</strong></td>
+                                <td>Jorge Eliecer (300 555 1234)</td>
+                                <td>Avenida Suba #100-23</td>
+                                <td>20 Jun, 2026</td>
+                                <td><span class="etiqueta-estado completado">Completado</span></td>
+                                <td>
+                                    <div class="botones-accion">
+                                        <span style="color: var(--texto-secundario); font-size: 12px; font-weight: 500;">Pagado con éxito</span>
+                                    </div>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,204 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --color-primario: #2563eb;       /* Azul Confiapp */
+    --color-primario-enfoque: #1d4ed8;
+    --color-secundario: #0f172a;     /* Gris muy oscuro */
+    --color-texto: #334155;          /* Gris para textos informativos */
+    --fondo-pantalla: #f1f5f9;       /* Fondo gris claro */
+    --fondo-tarjeta: #ffffff;
+    --radio-borde: 16px;
+    --transicion: all 0.3s ease;
+}
+
+.contenedor-pantalla {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: var(--fondo-pantalla);
+    padding: 20px;
+    /* Fondo decorativo sutil con degradado lineal */
+    background: linear-gradient(135deg, #cbd5e1 0%, #f1f5f9 100%);
+}
+
+.tarjeta-login {
+    background-color: var(--fondo-tarjeta);
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: var(--radio-borde);
+    box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+}
+
+.encabezado-login {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.encabezado-login .logotipo {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--color-primario);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 15px;
+}
+
+.encabezado-login h2 {
+    font-size: 22px;
+    color: var(--color-secundario);
+    margin-bottom: 8px;
+}
+
+.encabezado-login p {
+    font-size: 14px;
+    color: #64748b;
+}
+
+.formulario-login {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.grupo-entrada {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.grupo-entrada label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-secundario);
+}
+
+.fila-etiqueta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.enlace-olvido {
+    font-size: 13px;
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.enlace-olvido:hover {
+    text-decoration: underline;
+}
+
+.bloque-input {
+    display: flex;
+    align-items: center;
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 0 12px;
+    transition: var(--transicion);
+}
+
+.bloque-input:focus-within {
+    border-color: var(--color-primario);
+    box-shadow: 0 0 0 3px #dbeafe;
+    background-color: #ffffff;
+}
+
+.bloque-input i {
+    color: #94a3b8;
+    font-size: 16px;
+    margin-right: 10px;
+}
+
+.bloque-input input {
+    border: none;
+    outline: none;
+    background: transparent;
+    width: 100%;
+    padding: 12px 0;
+    font-size: 15px;
+    color: var(--color-secundario);
+}
+
+.opciones-extras {
+    display: flex;
+    align-items: center;
+}
+
+.contenedor-checkbox {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+    color: #475569;
+    cursor: pointer;
+    user-select: none;
+}
+
+.boton-ingresar {
+    background-color: var(--color-primario);
+    color: white;
+    border: none;
+    padding: 14px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    transition: var(--transicion);
+    margin-top: 10px;
+}
+
+.boton-ingresar:hover {
+    background-color: var(--color-primario-enfoque);
+}
+
+.pie-login {
+    text-align: center;
+    margin-top: 30px;
+    border-top: 1px solid #e2e8f0;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    font-size: 14px;
+}
+
+.pie-login a {
+    color: var(--color-primario);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.pie-login a:hover {
+    text-decoration: underline;
+}
+
+.boton-regresar {
+    color: #64748b !important;
+    font-size: 13px;
+    font-weight: 500 !important;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.boton-regresar:hover {
+    color: var(--color-secundario) !important;
+}

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mano a mano - Servicios Técnicos para el Hogar</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="encabezado-principal">
+        <div class="contenedor-navegacion">
+            <div class="logotipo">
+                <i class="fa-solid fa-handshake-angle"></i> mano a mano
+            </div>
+            <nav class="navegacion-principal">
+                <ul>
+                    <li><a href="#" class="activo">Inicio</a></li>
+                    <a href="error404.html">Buscar Técnico</a>
+                    <a href="error404.html">Mis Servicios</a>
+                    <a href="error404.html">Soporte</a>
+                </ul>
+            </nav>
+            <div class="botones-autenticacion">
+        <a href="login.html" class="boton-ingreso" style="text-decoration: none; display: inline-block; text-align: center;">Iniciar Sesión</a>
+    <a href="registro.html" class="boton-registro" style="text-decoration: none; display: inline-block; text-align: center;">Registrarse</a>
+</div>
+        </div>
+    </header>
+    <section class="seccion-formulario-index" style="padding: 60px 20px; max-width: 1200px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 40px; align-items: center;">
+    
+    <div style="flex: 1; min-width: 300px;">
+        <h1 style="font-size: 36px; color: #0f172a; font-weight: 800; line-height: 1.2; margin-bottom: 15px;">
+            Encuentra un técnico de confianza en minutos
+        </h1>
+        <p style="color: #64748b; font-size: 16px; line-height: 1.6; margin-bottom: 20px;">
+            Soluciona los problemas de tu hogar con personal verificado y calificado. Describe lo que necesitas y del resto nos encargamos nosotros.
+        </p>
+        <div style="display: flex; gap: 15px; color: #2563eb; font-weight: 600; font-size: 14px;">
+            <span><i class="fa-solid fa-shield-halved"></i> 100% Seguro</span>
+            <span><i class="fa-solid fa-bolt"></i> Respuesta Rápida</span>
+        </div>
+    </div>
+
+    <div style="flex: 1; min-width: 300px; background: #ffffff; padding: 30px; border-radius: 12px; box-shadow: 0 10px 25px rgba(0,0,0,0.05); border: 1px solid #e2e8f0;">
+        <h3 style="margin-bottom: 20px; color: #1e293b; font-size: 20px;">
+            <i class="fa-solid fa-magnifying-glass-lazy" style="color: #2563eb;"></i> ¿Qué necesitas reparar hoy?
+        </h3>
+        
+        <form action="login.html" method="GET" style="display: flex; flex-direction: column; gap: 15px;">
+            
+            <div>
+                <label style="display: block; font-size: 13px; font-weight: 600; color: #334155; margin-bottom: 6px;">¿Qué servicio requieres?</label>
+                <select required style="width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; color: #1e293b; background-color: #f8fafc;">
+                    <option value="">Selecciona una categoría...</option>
+                    <option value="plomeria">Plomería / Fontanería</option>
+                    <option value="electricidad">Electricidad</option>
+                    <option value="pintura">Pintura e Interiores</option>
+                    <option value="cerrajeria">Cerrajería de Emergencia</option>
+                </select>
+            </div>
+
+            <div>
+                <label style="display: block; font-size: 13px; font-weight: 600; color: #334155; margin-bottom: 6px;">¿En qué ciudad te encuentras?</label>
+                <input type="text" required placeholder="Ej: Bogotá, Medellín, Cali..." style="width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; color: #1e293b; background-color: #f8fafc;">
+            </div>
+
+            <div>
+                <label style="display: block; font-size: 13px; font-weight: 600; color: #334155; margin-bottom: 6px;">Cuéntanos brevemente el problema:</label>
+                <textarea placeholder="Ej: El grifo de la cocina gotea o necesito instalar tres lámparas..." rows="2" style="width: 100%; padding: 11px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 14px; font-family: inherit; resize: none; background-color: #f8fafc;"></textarea>
+            </div>
+
+            <button type="submit" style="background-color: #2563eb; color: white; border: none; padding: 13px; border-radius: 6px; font-size: 15px; font-weight: 600; cursor: pointer; transition: background 0.2s; margin-top: 5px;">
+                Buscar Técnico Disponible
+            </button>
+            
+        </form>
+    </div>
+</section>
+    <section class="seccion-bienvenida">
+        <div class="contenido-bienvenida">
+            <h1>Encuentra profesionales de confianza para tu hogar</h1>
+            <p>Soluciones rápidas, seguras y garantizadas a un solo clic de distancia.</p>
+            
+            <div class="contenedor-barra-busqueda">
+                <div class="entrada-busqueda">
+                    <i class="fa-solid fa-briefcase"></i>
+                    <input type="text" placeholder="¿Qué servicio necesitas? (Ej. Plomero)">
+                </div>
+                <div class="entrada-busqueda">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <input type="text" placeholder="Tu ciudad o barrio...">
+                </div>
+                <button class="boton-buscar">Buscar Técnico</button>
+            </div>
+        </div>
+    </section>
+
+    <main class="contenedor-catalogo">
+        <h2 class="titulo-seccion">Categorías de Servicios Más Buscadas</h2>
+        <p class="subtitulo-seccion">Selecciona el oficio que requieres para ver los técnicos disponibles en tu zona.</p>
+
+        <div class="cuadrula-servicios">
+
+            <div class="tarjeta-servicio">
+                <div class="icono-tarjeta fondo-electricista">
+                    <i class="fa-solid fa-bolt"></i>
+                </div>
+                <div class="contenido-tarjeta">
+                    <h3>Electricista</h3>
+                    <p>Soluciona fallos eléctricos, instalaciones de redes, iluminación y mantenimiento preventivo para garantizar la seguridad de tu hogar.</p>
+                    <a href="#" class="boton-tarjeta">Ver Técnicos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <div class="icono-tarjeta fondo-jardinero">
+                    <i class="fa-solid fa-seedling"></i>
+                </div>
+                <div class="contenido-tarjeta">
+                    <h3>Jardinero</h3>
+                    <p>Diseño, poda, control de plagas y cuidado integral de tus zonas verdes y plantas para mantener tus espacios frescos y llenos de vida.</p>
+                    <a href="#" class="boton-tarjeta">Ver Técnicos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <div class="icono-tarjeta fondo-pintor">
+                    <i class="fa-solid fa-paint-roller"></i>
+                </div>
+                <div class="contenido-tarjeta">
+                    <h3>Pintor</h3>
+                    <p>Renovación de fachadas, interiores y acabados profesionales con aplicación de pintura de alta calidad adaptada a tu estilo.</p>
+                    <a href="#" class="boton-tarjeta">Ver Técnicos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <div class="icono-tarjeta fondo-fontanero">
+                    <i class="fa-solid fa-faucet"></i>
+                </div>
+                <div class="contenido-tarjeta">
+                    <h3>Fontanero / Plomero</h3>
+                    <p>Reparación de fugas, destape de tuberías, instalación de grifería y mantenimiento técnico de redes de agua y gas doméstico.</p>
+                    <a href="#" class="boton-tarjeta">Ver Técnicos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <div class="icono-tarjeta fondo-paseador">
+                    <i class="fa-solid fa-dog"></i>
+                </div>
+                <div class="contenido-tarjeta">
+                    <h3>Paseador de Mascotas</h3>
+                    <p>Recorridos programados, ejercicio y cuidado responsable para que tu mascota se mantenga activa, saludable y feliz mientras trabajas.</p>
+                    <a href="#" class="boton-tarjeta">Ver Técnicos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+            <div class="tarjeta-servicio">
+                <div class="icono-tarjeta fondo-cerrajero">
+                    <i class="fa-solid fa-key"></i>
+                </div>
+                <div class="contenido-tarjeta">
+                    <h3>Cerrajero</h3>
+                    <p>Apertura de puertas de emergencia, cambio de guardas, instalación de cerraduras de seguridad y duplicado de llaves las 24 horas.</p>
+                    <a href="#" class="boton-tarjeta">Ver Técnicos <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+    <div style="text-align:center; margin:30px;">
+    <a href="error505.html"
+       style="background:red; color:white; padding:12px 20px; text-decoration:none; border-radius:6px;">
+        Ver mapa
+    </a>
+</div>
+
+    <footer class="pie-pagina">
+        <p>&copy; 2026 Confiapp S.A.S. - Proyecto Tecnólogo ADSO (SENA). Todos los derechos reservados.</p>
+    </footer>
+
+</body>
+</html>

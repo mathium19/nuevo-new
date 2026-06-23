@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confiapp - Crear Cuenta</title>
+    <link rel="stylesheet" href="css/registro.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="contenedor-pantalla">
+        
+        <div class="tarjeta-registro">
+            
+            <div class="encabezado-registro">
+                <div class="logotipo">
+                    <i class="fa-solid fa-handshake-angle"></i> Confiapp
+                </div>
+                <h2>Crea tu cuenta</h2>
+                <p>Únete a la plataforma líder en soluciones para el hogar.</p>
+            </div>
+
+            <form class="formulario-registro">
+                
+                <div class="fila-dos-columnas">
+                    <div class="grupo-entrada">
+                        <label for="nombres">Nombres</label>
+                        <div class="bloque-input">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="nombres" placeholder="Ej. Juan Carlos" required>
+                        </div>
+                    </div>
+                    <div class="grupo-entrada">
+                        <label for="apellidos">Apellidos</label>
+                        <div class="bloque-input">
+                            <i class="fa-solid fa-user"></i>
+                            <input type="text" id="apellidos" placeholder="Ej. Pérez Gómez" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="grupo-entrada">
+                    <label for="correo">Correo Electrónico</label>
+                    <div class="bloque-input">
+                        <i class="fa-solid fa-envelope"></i>
+                        <input type="email" id="correo" placeholder="correo@ejemplo.com" required>
+                    </div>
+                </div>
+
+                <div class="fila-dos-columnas">
+                    <div class="grupo-entrada">
+                        <label for="telefono">Teléfono Celular</label>
+                        <div class="bloque-input">
+                            <i class="fa-solid fa-phone"></i>
+                            <input type="tel" id="telefono" placeholder="3001234567" required>
+                        </div>
+                    </div>
+                    <div class="grupo-entrada">
+                        <label for="rol">Tipo de Usuario</label>
+                        <div class="bloque-input">
+                            <i class="fa-solid fa-users-gear"></i>
+                            <select id="rol" onchange="evaluarRol()" required>
+                                <option value="cliente">Cliente (Busco servicios)</option>
+                                <option value="tecnico">Técnico Independiente</option>
+                            </select>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="campos-tecnicos" class="seccion-oculta">
+                    <h3 class="subtitulo-formulario">Información Profesional del Técnico</h3>
+                    
+                    <div class="fila-dos-columnas">
+                        <div class="grupo-entrada">
+                            <label for="categoria">Oficio o Especialidad</label>
+                            <div class="bloque-input">
+                                <i class="fa-solid fa-briefcase"></i>
+                                <select id="categoria">
+                                    <option value="">Selecciona tu oficio...</option>
+                                    <option value="1">Electricista</option>
+                                    <option value="2">Jardinero</option>
+                                    <option value="3">Pintor</option>
+                                    <option value="4">Fontanero / Plomero</option>
+                                    <option value="5">Paseador de Mascotas</option>
+                                    <option value="6">Cerrajero</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="grupo-entrada">
+                            <label for="precio">Precio Mínimo Estimado (COP)</label>
+                            <div class="bloque-input">
+                                <i class="fa-solid fa-hand-holding-dollar"></i>
+                                <input type="number" id="precio" placeholder="Ej. 50000">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="grupo-entrada">
+                        <label for="documento">Documento de Identidad (Cédula en PDF/Imagen)</label>
+                        <div class="bloque-input-archivo">
+                            <i class="fa-solid fa-file-arrow-up"></i>
+                            <input type="file" id="documento">
+                        </div>
+                    </div>
+
+                    <div class="grupo-entrada">
+                        <label for="tarjeta">Tarjeta Profesional o Certificación (Opcional)</label>
+                        <div class="bloque-input-archivo">
+                            <i class="fa-solid fa-certificate"></i>
+                            <input type="file" id="tarjeta">
+                        </div>
+                    </div>
+                </div>
+                <div class="fila-dos-columnas">
+                    <div class="grupo-entrada">
+                        <label for="contrasena">Contraseña</label>
+                        <div class="bloque-input">
+                            <i class="fa-solid fa-lock"></i>
+                            <input type="password" id="contrasena" placeholder="Mínimo 8 caracteres" required>
+                        </div>
+                    </div>
+                    <div class="grupo-entrada">
+                        <label for="confirmar-contrasena">Confirmar Contraseña</label>
+                        <div class="bloque-input">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            <input type="password" id="confirmar-contrasena" placeholder="Repite la contraseña" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="opciones-legales">
+                    <label class="contenedor-checkbox">
+                        <input type="checkbox" required>
+                        <span class="marcador-checkbox"></span>
+                        Acepto los <a href="#">Términos de Servicio</a> y las <a href="#">Políticas de Tratamiento de Datos Personales (Ley de Habeas Data)</a>.
+                    </label>
+                </div>
+
+                <button type="submit" class="boton-registrar">
+                    Crear Cuenta <i class="fa-solid fa-user-plus"></i>
+                </button>
+            </form>
+
+            <div class="pie-registro">
+            <p>¿Ya tienes una cuenta? <a href="login.html">Inicia Sesión aquí</a></p>
+            <a href="index.html" class="boton-regresar"><i class="fa-solid fa-arrow-left"></i> Volver al Inicio</a>
+            </div>
+
+        </div>
+    </div>
+
+    <script>
+        function evaluarRol() {
+            const listaDesplegable = document.getElementById('rol');
+            const seccionTecnicos = document.getElementById('campos-tecnicos');
+            
+            if (listaDesplegable.value === 'tecnico') {
+                seccionTecnicos.classList.remove('seccion-oculta');
+                seccionTecnicos.classList.add('seccion-visible');
+            } else {
+                seccionTecnicos.classList.remove('seccion-visible');
+                seccionTecnicos.classList.add('seccion-oculta');
+            }
+        }
+    </script>
+
+</body>
+</html>

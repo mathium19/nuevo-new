@@ -1,0 +1,280 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+:root {
+    --color-primario: #2563eb;       /* Azul Corporativo */
+    --color-primario-enfoque: #1d4ed8;
+    --color-secundario: #0f172a;     /* Gris Oscuro / Fondo Oscuro */
+    --color-texto: #334155;          /* Gris para textos del cuerpo */
+    --fondo-claro: #f8fafc;          /* Fondo general de la web */
+    --fondo-tarjeta: #ffffff;        /* Fondo blanco de los componentes */
+    --radio-borde: 12px;
+    --transicion: all 0.3s ease;
+}
+
+body {
+    background-color: var(--fondo-claro);
+    color: var(--color-texto);
+}
+
+.encabezado-principal {
+    background-color: #ffffff;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+.contenedor-navegacion {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+}
+
+.logotipo {
+    font-size: 24px;
+    font-weight: 700;
+    color: var(--color-primario);
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.navegacion-principal ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.navegacion-principal a {
+    text-decoration: none;
+    color: var(--color-secundario);
+    font-weight: 500;
+    transition: var(--transicion);
+}
+
+.navegacion-principal a:hover, .navegacion-principal a.activo {
+    color: var(--color-primario);
+}
+
+.botones-autenticacion {
+    display: flex;
+    gap: 12px;
+}
+
+.boton-ingreso {
+    background: transparent;
+    border: 1px solid var(--color-primario);
+    color: var(--color-primario);
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transicion);
+}
+
+.boton-ingreso:hover {
+    background-color: #eff6ff;
+}
+
+.boton-registro {
+    background-color: var(--color-primario);
+    border: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: var(--transicion);
+}
+
+.boton-registro:hover {
+    background-color: var(--color-primario-enfoque);
+}
+
+.seccion-bienvenida {
+    background: linear-gradient(135deg, #1e3a8a 0%, #2563eb 100%);
+    color: white;
+    padding: 140px 20px 80px 20px;
+    text-align: center;
+}
+
+.contenido-bienvenida h1 {
+    font-size: 38px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.contenido-bienvenida p {
+    font-size: 18px;
+    opacity: 0.9;
+    margin-bottom: 35px;
+}
+
+.contenedor-barra-busqueda {
+    background-color: #ffffff;
+    padding: 10px;
+    border-radius: 50px;
+    max-width: 850px;
+    margin: 0 auto;
+    display: flex;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+}
+
+.entrada-busqueda {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 0 15px;
+    border-right: 1px solid #e2e8f0;
+}
+
+.entrada-busqueda:nth-child(2) {
+    border-right: none;
+}
+
+.entrada-busqueda i {
+    color: #94a3b8;
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.entrada-busqueda input {
+    border: none;
+    outline: none;
+    width: 100%;
+    font-size: 16px;
+    color: var(--color-secundario);
+}
+
+.boton-buscar {
+    background-color: var(--color-secundario);
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    border-radius: 50px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transicion);
+}
+
+.boton-buscar:hover {
+    background-color: #1e293b;
+    transform: scale(1.02);
+}
+
+.contenedor-catalogo {
+    max-width: 1200px;
+    margin: 60px auto;
+    padding: 0 20px;
+    text-align: center;
+}
+
+.titulo-seccion {
+    font-size: 28px;
+    color: var(--color-secundario);
+    margin-bottom: 10px;
+}
+
+.subtitulo-seccion {
+    font-size: 16px;
+    color: #64748b;
+    margin-bottom: 40px;
+}
+
+/* Grilla adaptable responsiva */
+.cuadrula-servicios {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 30px;
+}
+
+.tarjeta-servicio {
+    background-color: var(--fondo-tarjeta);
+    border-radius: var(--radio-borde);
+    overflow: hidden;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    border: 1px solid #e2e8f0;
+    display: flex;
+    flex-direction: column;
+    transition: var(--transicion);
+}
+
+.tarjeta-servicio:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -4px rgba(0, 0, 0, 0.1);
+}
+
+.icono-tarjeta {
+    height: 120px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 45px;
+    color: white;
+}
+
+.fondo-electricista { background: linear-gradient(135deg, #f59e0b, #d97706); }
+.fondo-jardinero     { background: linear-gradient(135deg, #10b981, #059669); }
+.fondo-pintor        { background: linear-gradient(135deg, #ec4899, #db2777); }
+.fondo-fontanero     { background: linear-gradient(135deg, #06b6d4, #0891b2); }
+.fondo-paseador      { background: linear-gradient(135deg, #84cc16, #65a30d); }
+.fondo-cerrajero     { background: linear-gradient(135deg, #6366f1, #4f46e5); }
+
+.contenido-tarjeta {
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+    text-align: left;
+}
+
+.contenido-tarjeta h3 {
+    font-size: 20px;
+    color: var(--color-secundario);
+    margin-bottom: 12px;
+}
+
+.contenido-tarjeta p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #475569;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.boton-tarjeta {
+    text-decoration: none;
+    color: var(--color-primario);
+    font-weight: 600;
+    font-size: 15px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    transition: var(--transicion);
+}
+
+.boton-tarjeta:hover {
+    color: var(--color-primario-enfoque);
+    gap: 10px; 
+}
+
+.pie-pagina {
+    background-color: var(--color-secundario);
+    color: #94a3b8;
+    text-align: center;
+    padding: 25px 20px;
+    margin-top: 80px;
+    font-size: 14px;
+}
+

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confiapp - Mi Panel de Cliente</title>
+    <link rel="stylesheet" href="css/dashboard3.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <div class="contenedor-dashboard">
+
+        <aside class="barra-lateral">
+            
+            <div class="seccion-roles">
+                <span>Navegación Prototipo</span>
+                <ul>
+                    <li><a href="dashboard.html"><i class="fa-solid fa-user-shield"></i> Panel Admin</a></li>
+                    <li><a href="dashboard2.html"><i class="fa-solid fa-helmet-safety"></i> Panel Técnico</a></li>
+                    <li><a href="dashboard3.html" style="color: white; font-weight: 600;"><i class="fa-solid fa-user"></i> Panel Cliente</a></li>
+                </ul>
+            </div>
+
+            <div class="marca-plataforma">
+                <i class="fa-solid fa-handshake-angle"></i> Confiapp
+            </div>
+            
+            <nav class="menu-navegacion">
+                <ul>
+                    <li><a href="#" class="activo"><i class="fa-solid fa-house"></i> Mis Solicitudes</a></li>
+                    <li><a href="#"><i class="fa-solid fa-credit-card"></i> Pagos y Facturas</a></li>
+                    <li><a href="#"><i class="fa-solid fa-comment-dots"></i> Mensajes</a></li>
+                </ul>
+            </nav>
+
+            <div class="zona-salir">
+                <a href="index.html" class="boton-salir">
+                    <i class="fa-solid fa-right-from-bracket"></i> Cerrar Sesión
+                </a>
+            </div>
+        </aside>
+
+        <main class="contenido-principal">
+            
+            <header class="barra-superior">
+                <div class="bienvenida">
+                    <h2>Panel de Usuario</h2>
+                    <p>Solicita asistencia técnica confiable para tu hogar en pocos pasos.</p>
+                </div>
+                
+                <div class="perfil-cliente">
+                    <button class="btn-solicitar"><i class="fa-solid fa-plus"></i> Solicitar Servicio</button>
+                    <div class="avatar-cliente">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <span>Carlos Mendoza</span>
+                </div>
+            </header>
+
+            <section class="bloque-metricas">
+                
+                <div class="tarjeta-metrica">
+                    <div class="metrica-info">
+                        <h3>Servicios Solicitados</h3>
+                        <p class="valor">1</p>
+                        <span class="subtexto" style="color: #64748b;">Esperando asignación</span>
+                    </div>
+                    <div class="metrica-icono bg-azul">
+                        <i class="fa-solid fa-file-invoice"></i>
+                    </div>
+                </div>
+
+                <div class="tarjeta-metrica">
+                    <div class="metrica-info">
+                        <h3>En Ejecución</h3>
+                        <p class="valor">1</p>
+                        <span class="subtexto" style="color: #d97706;">El técnico está trabajando</span>
+                    </div>
+                    <div class="metrica-icono bg-naranja">
+                        <i class="fa-solid fa-person-digging"></i>
+                    </div>
+                </div>
+
+                <div class="tarjeta-metrica">
+                    <div class="metrica-info">
+                        <h3>Total Histórico</h3>
+                        <p class="valor">5</p>
+                        <span class="subtexto" style="color: #16a34a;">Servicios completados con éxito</span>
+                    </div>
+                    <div class="metrica-icono bg-verde">
+                        <i class="fa-solid fa-circle-check"></i>
+                    </div>
+                </div>
+
+            </section>
+
+            <section class="bloque-servicios">
+                <h3 class="titulo-seccion">Seguimiento de mis Contrataciones</h3>
+                
+                <div class="tabla-responsiva">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>ID Servicio</th>
+                                <th>Técnico / Oficio</th>
+                                <th>Descripción de la Falla</th>
+                                <th>Fecha Programada</th>
+                                <th>Estado</th>
+                                <th>Acción</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>#SRV-305</strong></td>
+                                <td>Buscando Profesional...</td>
+                                <td>Mantenimiento de jardín y poda de césped.</td>
+                                <td>Mañana - 09:00 AM</td>
+                                <td><span class="etiqueta-estado solicitado">Solicitado</span></td>
+                                <td><span style="color: var(--texto-secundario); font-size: 13px;">Esperando Técnico</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#SRV-302</strong></td>
+                                <td>Andrés López (Plomero)</td>
+                                <td>Fuga de agua severa en el lavaplatos principal.</td>
+                                <td>Hoy - 02:00 PM</td>
+                                <td><span class="etiqueta-estado ejecucion">En Ejecución</span></td>
+                                <td><button class="btn-calificar" style="background-color: #3b82f6;">Ver Ubicación</button></td>
+                            </tr>
+                            <tr>
+                                <td><strong>#SRV-298</strong></td>
+                                <td>Patricia Gómez (Pintora)</td>
+                                <td>Pintura de fachada exterior de dos niveles.</td>
+                                <td>20 Jun, 2026</td>
+                                <td><span class="etiqueta-estado finalizado">Finalizado</span></td>
+                                <td><button class="btn-calificar"><i class="fa-solid fa-star"></i> Calificar</button></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
